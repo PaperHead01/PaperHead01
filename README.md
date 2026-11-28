@@ -1,8 +1,8 @@
 # Aditya Pandey
 
-<h3 align="center">
+<h2 align="center">
   <span style="color:#4A943E; font-family:monospace;">SOC | Digital Forensics | Incident Response</span>
-</h3>
+</h2>
 
 <p align="center">
   <a href="mailto:adityapandey01@protonmail.com">
