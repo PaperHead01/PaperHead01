@@ -56,10 +56,3 @@ I work across **Security Operations, Digital Forensics, Vulnerability Assessment
 
 ---
 
-<p align="center">
-  <i>Understand the system. Investigate the evidence. Strengthen the defense.</i>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=PaperHead01&style=flat-square&color=00A67D&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
