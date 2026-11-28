@@ -1,8 +1,8 @@
 # Aditya Pandey
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=00F7A5&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;SOC+%7C+Digital+Forensics+%7C+Incident+Response;Investigating+Threats.+Analyzing+Evidence.;Building+Tools+for+Security+Operations." alt="Typing SVG" />
-</p>
+<h3 align="center">
+  <span style="color:#00F7A5; font-family:monospace;">SOC | Digital Forensics | Incident Response</span>
+</h3>
 
 <p align="center">
   <a href="mailto:adityapandey01@protonmail.com">
