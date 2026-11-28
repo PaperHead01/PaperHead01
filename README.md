@@ -8,8 +8,10 @@
   <a href="https://github.com/PaperHead01">
     <img src="https://img.shields.io/badge/GitHub-PaperHead01-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href=" https://www.linkedin.com/in/adityapandey0805/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/adityapandey0805/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
 ---
