@@ -1,4 +1,4 @@
-
+<h3 align="center">Aditya Pandey</h2>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&color=00F7A5&center=true&vCenter=true&width=650&lines=SOC+%7C+Digital+Forensics+%7C+Incident+Response" alt="SOC | Digital Forensics | Incident Response" />
 </p>
