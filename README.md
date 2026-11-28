@@ -1,7 +1,7 @@
 # Aditya Pandey
 
 <h3 align="center">
-  <span style="color:4A943E; font-family:monospace;">SOC | Digital Forensics | Incident Response</span>
+  <span style="color:#4A943E; font-family:monospace;">SOC | Digital Forensics | Incident Response</span>
 </h3>
 
 <p align="center">
