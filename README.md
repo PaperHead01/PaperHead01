@@ -5,9 +5,6 @@
 </p>
 
 <p align="center">
-  <a href="mailto:adityapandey01@protonmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-00A67D?style=for-the-badge&logo=protonmail&logoColor=white" />
-  </a>
   <a href="https://github.com/PaperHead01">
     <img src="https://img.shields.io/badge/GitHub-PaperHead01-181717?style=for-the-badge&logo=github" />
   </a>
